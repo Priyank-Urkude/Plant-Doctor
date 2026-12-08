@@ -1,0 +1,6 @@
+streamlit>=1.36
+numpy
+pillow
+# TFLite runtime - install ONE of these (the first is the lightest):
+ai-edge-litert
+# tensorflow
